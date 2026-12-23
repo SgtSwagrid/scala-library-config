@@ -59,14 +59,12 @@
     }, {
       "target": {
         "owner": "SgtSwagrid",
-        "name": "themis",
-        "root": "dike"
+        "name": "dike"
       }
     }, {
       "target": {
         "owner": "SgtSwagrid",
-        "name": "themis",
-        "root": "laminar-components"
+        "name": "laminar-components"
       }
     }, {
       "target": {
